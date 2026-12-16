@@ -22,16 +22,16 @@ class _ExerciseSelectScreenState extends State<ExerciseSelectScreen> {
 
   // Which exercises are recommended first for each goal, in priority order.
   static const Map<String, List<String>> _goalOrder = {
-    'sixpack': ['situp', 'pushup', 'bicep', 'squat', 'jumpingjack'],
-    'fit': ['jumpingjack', 'squat', 'pushup', 'bicep', 'situp'],
-    'general': ['squat', 'jumpingjack', 'pushup', 'situp', 'bicep'],
+    'sixpack': ['situp', 'plank', 'pushup', 'bicep', 'squat', 'lunge', 'jumpingjack'],
+    'fit': ['jumpingjack', 'squat', 'lunge', 'pushup', 'bicep', 'situp', 'plank'],
+    'general': ['squat', 'lunge', 'jumpingjack', 'pushup', 'situp', 'plank', 'bicep'],
   };
 
   // How many of the top of that order count as "recommended" vs "other".
   static const Map<String, int> _recommendedCount = {
-    'sixpack': 2,
+    'sixpack': 3,
     'fit': 3,
-    'general': 2,
+    'general': 3,
   };
 
   @override
@@ -51,9 +51,11 @@ class _ExerciseSelectScreenState extends State<ExerciseSelectScreen> {
   Map<String, Map<String, dynamic>> _allExercises(AppStrings s) => {
         "pushup": {"label": s.t('exercise_pushup_name'), "icon": Icons.fitness_center},
         "squat": {"label": s.t('exercise_squat_name'), "icon": Icons.airline_seat_legroom_extra},
+        "lunge": {"label": s.t('exercise_lunge_name'), "icon": Icons.directions_run},
         "bicep": {"label": s.t('exercise_bicep_name'), "icon": Icons.sports_gymnastics},
         "situp": {"label": s.t('exercise_situp_name'), "icon": Icons.accessibility_new},
         "jumpingjack": {"label": s.t('exercise_jumpingjack_name'), "icon": Icons.sports_handball},
+        "plank": {"label": s.t('exercise_plank_name'), "icon": Icons.timer_outlined},
       };
 
   String _goalLabel(AppStrings s) {

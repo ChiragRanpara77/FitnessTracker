@@ -71,6 +71,49 @@ class LocalStorageService {
     return list.map((e) => jsonDecode(e) as Map<String, dynamic>).toList().reversed.toList();
   }
 
+  /// Simple local stats computed from the stored history — no server call,
+  /// just reading the same local history list.
+  Future<Map<String, int>> getStats() async {
+    final history = await getHistory();
+    final totalSessions = history.length;
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+
+    final Set<String> dayKeys = {};
+    int thisWeek = 0;
+    for (final item in history) {
+      final dateStr = item['date'] as String? ?? '';
+      if (dateStr.length < 10) continue;
+      final dayKey = dateStr.substring(0, 10);
+      dayKeys.add(dayKey);
+      try {
+        final d = DateTime.parse(dayKey);
+        if (today.difference(d).inDays < 7) thisWeek++;
+      } catch (_) {
+        // skip unparseable dates rather than crash on bad data
+      }
+    }
+
+    int streak = 0;
+    var cursor = today;
+    while (true) {
+      final key =
+          '${cursor.year.toString().padLeft(4, '0')}-${cursor.month.toString().padLeft(2, '0')}-${cursor.day.toString().padLeft(2, '0')}';
+      if (dayKeys.contains(key)) {
+        streak++;
+        cursor = cursor.subtract(const Duration(days: 1));
+      } else {
+        break;
+      }
+    }
+
+    return {
+      'totalSessions': totalSessions,
+      'thisWeek': thisWeek,
+      'streak': streak,
+    };
+  }
+
   Future<void> logout() async {
     final p = await SharedPreferences.getInstance();
     await p.remove(_kUsername);
