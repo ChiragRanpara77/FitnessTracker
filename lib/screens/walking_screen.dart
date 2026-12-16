@@ -34,7 +34,7 @@ class _WalkingScreenState extends State<WalkingScreen> {
       _currentSteps = 0;
       _permissionDenied = false;
     });
-    _sub = Pedometer.stepCountStream.listen((event) {
+    _sub = Pedometer.stepCountStream().listen((event) {
       if (_startSteps < 0) {
         _startSteps = event.steps;
       }
