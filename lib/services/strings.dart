@@ -49,6 +49,22 @@ class AppStrings {
       "form_good": "Great rep!",
       "form_hold_steady": "Hold this position",
       "form_need_full_motion": "Do the full motion to count",
+      "how_to_do_it": "How to do it",
+      "start_workout": "Start Workout",
+      "tutorial_pushup":
+          "1. Hands under shoulders, body in a straight line.\n2. Lower your chest until your elbows bend about 90°.\n3. Push back up until arms are fully extended.\n4. Keep your core tight throughout.",
+      "tutorial_squat":
+          "1. Feet shoulder-width apart, toes slightly out.\n2. Bend your knees and hips, sit back like sitting in a chair.\n3. Go down until thighs are near parallel to the ground.\n4. Push through your heels to stand back up.",
+      "tutorial_lunge":
+          "1. Step one leg forward, lower your hips until both knees bend about 90°.\n2. Keep your front knee above your ankle, not past your toes.\n3. Push back up to standing.\n4. Alternate legs each rep.",
+      "tutorial_bicep":
+          "1. Stand tall, elbows close to your body.\n2. Curl your forearm up toward your shoulder.\n3. Squeeze at the top, then lower slowly and fully.\n4. Avoid swinging your body for momentum.",
+      "tutorial_situp":
+          "1. Lie on your back, knees bent, feet flat on the ground.\n2. Cross your arms over your chest.\n3. Lift your torso up until it's near vertical.\n4. Lower back down with control.",
+      "tutorial_jumpingjack":
+          "1. Start standing, feet together, arms at your sides.\n2. Jump your feet apart while raising your arms overhead.\n3. Jump back to the start position.\n4. Keep a steady, even rhythm.",
+      "tutorial_plank":
+          "1. Forearms and toes on the ground, body in one straight line.\n2. Keep your hips level — not sagging or raised up.\n3. Engage your core and glutes.\n4. Hold the position and breathe steadily.",
       "settings": "Settings",
       "language": "Language",
       "logout": "Log out",
@@ -116,6 +132,22 @@ class AppStrings {
       "form_good": "बढ़िया रेप!",
       "form_hold_steady": "यह पोज़िशन बनाए रखें",
       "form_need_full_motion": "गिनने के लिए पूरी हरकत करें",
+      "how_to_do_it": "कैसे करें",
+      "start_workout": "वर्कआउट शुरू करें",
+      "tutorial_pushup":
+          "1. हाथ कंधों के नीचे, शरीर एक सीधी रेखा में।\n2. छाती को तब तक नीचे लाएं जब तक कोहनी लगभग 90° न मुड़े।\n3. हाथ पूरी तरह सीधे होने तक वापस ऊपर धकेलें।\n4. पूरे समय कोर टाइट रखें।",
+      "tutorial_squat":
+          "1. पैर कंधे जितने चौड़े, पंजे थोड़े बाहर की ओर।\n2. घुटने और कूल्हे मोड़ें, कुर्सी पर बैठने जैसे पीछे जाएं।\n3. जांघें जमीन के लगभग समानांतर होने तक नीचे जाएं।\n4. एड़ियों से धक्का देकर वापस खड़े हों।",
+      "tutorial_lunge":
+          "1. एक पैर आगे बढ़ाएं, दोनों घुटने लगभग 90° मुड़ने तक कूल्हे नीचे करें।\n2. आगे वाला घुटना टखने के ऊपर रखें, पंजों से आगे न जाए।\n3. वापस खड़े होने के लिए धक्का दें।\n4. हर रेप में पैर बदलें।",
+      "tutorial_bicep":
+          "1. सीधे खड़े रहें, कोहनी शरीर के पास।\n2. अग्रबाहु को कंधे की ओर मोड़ें।\n3. ऊपर दबाव डालें, फिर धीरे-धीरे पूरा नीचे लाएं।\n4. झटके से शरीर न हिलाएं।",
+      "tutorial_situp":
+          "1. पीठ के बल लेटें, घुटने मुड़े, पैर जमीन पर सपाट।\n2. हाथ छाती पर क्रॉस करें।\n3. धड़ को लगभग सीधा होने तक ऊपर उठाएं।\n4. नियंत्रण के साथ वापस नीचे लाएं।",
+      "tutorial_jumpingjack":
+          "1. सीधे खड़े रहें, पैर साथ, हाथ बगल में।\n2. पैर फैलाते हुए हाथ ऊपर उठाएं।\n3. वापस शुरुआती स्थिति में कूदें।\n4. एक स्थिर लय बनाए रखें।",
+      "tutorial_plank":
+          "1. अग्रबाहु और पंजे जमीन पर, शरीर एक सीधी रेखा में।\n2. कूल्हे न झुकें, न ज़्यादा ऊपर उठें।\n3. कोर और ग्लूट्स को कसें।\n4. स्थिति बनाए रखें और सांस लेते रहें।",
       "settings": "सेटिंग्स",
       "language": "भाषा",
       "logout": "लॉग आउट",
@@ -183,6 +215,22 @@ class AppStrings {
       "form_good": "સરસ રેપ!",
       "form_hold_steady": "આ પોઝિશન જાળવી રાખો",
       "form_need_full_motion": "ગણવા માટે પૂરી હલનચલન કરો",
+      "how_to_do_it": "કેવી રીતે કરવું",
+      "start_workout": "વર્કઆઉટ શરૂ કરો",
+      "tutorial_pushup":
+          "1. હાથ ખભા ની નીચે, શરીર એક સીધી લાઇનમાં.\n2. છાતી ત્યાં સુધી નીચે લાવો જ્યાં સુધી કોણી લગભગ 90° ન વળે.\n3. હાથ પૂરેપૂરા સીધા થાય ત્યાં સુધી પાછા ઉપર ધકેલો.\n4. આખો સમય કોર ટાઇટ રાખો.",
+      "tutorial_squat":
+          "1. પગ ખભા જેટલા પહોળા, પંજા થોડા બહારની તરફ.\n2. ઘૂંટણ અને કમર વાળો, ખુરશી પર બેસતા હોવ એમ પાછળ જાઓ.\n3. જાંઘ જમીનને લગભગ સમાંતર થાય ત્યાં સુધી નીચે જાઓ.\n4. એડીઓથી ધક્કો મારી પાછા ઊભા થાઓ.",
+      "tutorial_lunge":
+          "1. એક પગ આગળ મૂકો, બંને ઘૂંટણ લગભગ 90° વળે ત્યાં સુધી કમર નીચે કરો.\n2. આગળનું ઘૂંટણ પગની ઘૂંટી ઉપર રાખો, પંજાથી આગળ ન જાય.\n3. પાછા ઊભા થવા ધક્કો મારો.\n4. દરેક રેપમાં પગ બદલો.",
+      "tutorial_bicep":
+          "1. સીધા ઊભા રહો, કોણી શરીરની નજીક.\n2. હાથના નીચેના ભાગને ખભા તરફ વાળો.\n3. ઉપર દબાવો, પછી ધીરે ધીરે પૂરેપૂરું નીચે લાવો.\n4. ઝટકાથી શરીર ન હલાવો.",
+      "tutorial_situp":
+          "1. પીઠ પર સૂઈ જાઓ, ઘૂંટણ વાળેલા, પગ જમીન પર સપાટ.\n2. હાથ છાતી પર ક્રોસ કરો.\n3. ધડ લગભગ સીધું થાય ત્યાં સુધી ઉપર ઉઠાવો.\n4. કાબૂ સાથે પાછું નીચે લાવો.",
+      "tutorial_jumpingjack":
+          "1. સીધા ઊભા રહો, પગ સાથે, હાથ બાજુમાં.\n2. પગ ફેલાવતા હાથ ઉપર ઉઠાવો.\n3. પાછા શરૂઆતની સ્થિતિમાં કૂદો.\n4. એક સરખી લય જાળવો.",
+      "tutorial_plank":
+          "1. હાથની નીચેનો ભાગ અને પંજા જમીન પર, શરીર એક સીધી લાઇનમાં.\n2. કમર નમે નહીં, વધારે ઊંચી પણ ન થાય.\n3. કોર અને ગ્લૂટ્સ ટાઇટ રાખો.\n4. પોઝિશન જાળવો અને સ્થિર શ્વાસ લો.",
       "settings": "સેટિંગ્સ",
       "language": "ભાષા",
       "logout": "લોગ આઉટ",

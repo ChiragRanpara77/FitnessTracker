@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/local_storage_service.dart';
 import '../services/strings.dart';
-import 'camera_workout_screen.dart';
+import 'exercise_tutorial_screen.dart';
 
 /// Shows exercises ordered and highlighted according to the goal (body type)
 /// the person picked at signup — Six Pack / Just Fit / General Fitness —
@@ -135,10 +135,12 @@ class _ExerciseSelectScreenState extends State<ExerciseSelectScreen> {
             Navigator.push(
               context,
               MaterialPageRoute(
-                builder: (_) => CameraWorkoutScreen(
+                builder: (_) => ExerciseTutorialScreen(
                   storage: widget.storage,
                   strings: widget.strings,
                   exerciseType: type,
+                  label: info['label'] as String,
+                  icon: info['icon'] as IconData,
                 ),
               ),
             );
